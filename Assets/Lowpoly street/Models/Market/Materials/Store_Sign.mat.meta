@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 43c0167c8d1063e4a88e5b3f540a4a9f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234625
+  packageName: Lowpoly street
+  packageVersion: 1.0
+  assetPath: Assets/Lowpoly street/Models/Market/Materials/Store_Sign.mat
+  uploadId: 535207

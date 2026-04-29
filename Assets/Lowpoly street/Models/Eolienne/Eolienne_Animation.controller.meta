@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 902b9586cd724224292d1d53070024ba
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234625
+  packageName: Lowpoly street
+  packageVersion: 1.0
+  assetPath: Assets/Lowpoly street/Models/Eolienne/Eolienne_Animation.controller
+  uploadId: 535207

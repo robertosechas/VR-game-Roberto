@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dd40cbbb972fe504a8e4711e8491654e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234625
+  packageName: Lowpoly street
+  packageVersion: 1.0
+  assetPath: Assets/Lowpoly street/Models/Cloud/Cloud1_Anim.controller
+  uploadId: 535207

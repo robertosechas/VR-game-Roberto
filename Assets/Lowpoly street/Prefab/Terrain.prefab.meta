@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a6fc8ec3bffbd544a9db1382ec21d67d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234625
+  packageName: Lowpoly street
+  packageVersion: 1.0
+  assetPath: Assets/Lowpoly street/Prefab/Terrain.prefab
+  uploadId: 535207

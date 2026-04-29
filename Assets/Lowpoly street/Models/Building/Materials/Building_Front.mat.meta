@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 603812505ecee494981676d9aab947db
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234625
+  packageName: Lowpoly street
+  packageVersion: 1.0
+  assetPath: Assets/Lowpoly street/Models/Building/Materials/Building_Front.mat
+  uploadId: 535207
